@@ -1,6 +1,6 @@
 # Booking Tutor
 
-Teman Belajar menyediakan pencarian tutor, kalender ketersediaan mingguan, reservasi sesi, perhitungan biaya, konfirmasi, dan riwayat belajar.
+Teman Belajar yang menyediakan pencarian tutor, kalender ketersediaan mingguan, reservasi sesi, perhitungan biaya, konfirmasi, dan riwayat belajar.
 
 ## Fitur
 
